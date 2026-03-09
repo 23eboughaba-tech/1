@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="wYfS_9kAs$iRXb+tOT4I" x="0" y="0"></block><block type="pxt-on-start" id="2Kum7dzpDd{.yek#/fiB" x="21" y="9"></block><block type="device_button_event" id="HyWM@W5O.:LGF*]4Z6}E" x="-193" y="205"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="controls_repeat_ext" id="`A%3|X+,^GYqDHioY2N)"><value name="TIMES"><shadow type="math_whole_number" id="]j`qE_ocTpWm9tQ#-X6Z"><field name="NUM">4</field></shadow></value><statement name="DO"><block type="device_show_leds" id="olDqg=?C!bE*)=U])psX"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="device_pause" id="VH,BVe]kBl.4V1CXqC//"><value name="pause"><shadow type="timePicker" id="u=6j051*QL-VB1K9MJ*e"><field name="ms">200</field></shadow></value><next><block type="device_clear_display" id="H,AdRmv]QOF3@Cq^#y9/"><next><block type="device_pause" id="z`6n)8xMN9#wvn|k#`LP"><value name="pause"><shadow type="timePicker" id="aX}Mw`bJ7.m{/gc[aQ/`"><field name="ms">200</field></shadow></value></block></next></block></next></block></next></block></statement></block></statement></block><block type="device_button_event" id="[Br#k7)[GRc,nnrX0%%_" disabled-reasons="pxt_automatic_disabled" x="166" y="217"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="controls_repeat_ext" id="RwmwcGi7]/*[@5a7j)sU" disabled-reasons="pxt_automatic_disabled"><value name="TIMES"><shadow type="math_whole_number" id="v|iM^UIeHCeqMcgi^~,2" disabled-reasons="pxt_automatic_disabled"><field name="NUM">4</field></shadow></value><statement name="DO"><block type="device_show_leds" id="_avn0M)JD*OAAg/%Xuv/" disabled-reasons="pxt_automatic_disabled"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        # . . . #
+        `</field><next><block type="device_pause" id="Y1,%uB]:C5/#/#v/Y|,h" disabled-reasons="pxt_automatic_disabled"><value name="pause"><shadow type="timePicker" id="6Wy%BmVR_?[k^tGJFDs)" disabled-reasons="pxt_automatic_disabled"><field name="ms">200</field></shadow></value><next><block type="device_clear_display" id="|Q(Yngfl1i9-}Iz,Fqt_" disabled-reasons="pxt_automatic_disabled"><next><block type="device_pause" id="q0_K]y05i}Gn9RcRh|JE" disabled-reasons="pxt_automatic_disabled"><value name="pause"><shadow type="timePicker" id="dLJOD!g,Tg*5C2ndL2/y" disabled-reasons="pxt_automatic_disabled"><field name="ms">200</field></shadow></value></block></next></block></next></block></next></block></statement></block></statement></block></xml>
